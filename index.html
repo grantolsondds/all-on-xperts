@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All-On-Xperts - Website Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --deep-teal: #0A7B7B;
+      --bright-teal: #0FB5B5;
+      --navy: #1A365D;
+      --gold: #C9A962;
+      --charcoal: #2D3748;
+    }
+    
+    .font-archivo { font-family: 'Archivo', sans-serif; }
+    .font-outfit { font-family: 'Outfit', sans-serif; }
+    
+    @keyframes rotateChevron {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(180deg); }
+    }
+    
+    @keyframes slideInText {
+      0% { opacity: 0; transform: translateX(-20px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+    
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    
+    .animate-chevron {
+      transform-origin: 50px 50px;
+      animation: rotateChevron 1.5s ease-in-out forwards;
+    }
+    
+    .animate-text {
+      animation: slideInText 0.5s ease-out 1.1s forwards;
+      opacity: 0;
+    }
+    
+    .animate-fade-1 { animation: fadeInUp 0.8s ease-out 1.8s forwards; opacity: 0; }
+    .animate-fade-2 { animation: fadeInUp 0.8s ease-out 2.0s forwards; opacity: 0; }
+    .animate-fade-3 { animation: fadeInUp 0.8s ease-out 2.2s forwards; opacity: 0; }
+    .animate-fade-4 { animation: fadeInUp 0.8s ease-out 2.4s forwards; opacity: 0; }
+    
+    .gradient-hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--deep-teal) 100%);
+    }
+    
+    .btn-primary {
+      background-color: var(--bright-teal);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    
+    .btn-primary:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(15, 181, 181, 0.3);
+    }
+    
+    .nav-scrolled {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+<body class="font-outfit text-gray-800">
+
+  <!-- Navigation -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <!-- Logo -->
+        <div class="flex items-center gap-3">
+          <svg viewBox="-10 -10 120 120" class="w-12 h-12">
+            <path d="M50 8 L20 92 L35 92 L50 55 L65 92 L80 92 Z" fill="white" id="nav-a"/>
+            <g class="animate-chevron">
+              <path d="M18 102.5 L50 50 L82 102.5" stroke="#0FB5B5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </g>
+          </svg>
+          <span class="font-archivo font-bold text-xl text-white animate-text" id="nav-wordmark">All-On-Xperts</span>
+        </div>
+        
+        <!-- Desktop Nav -->
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#" class="text-white/80 hover:text-white transition-colors nav-link">Courses</a>
+          <a href="#" class="text-white/80 hover:text-white transition-colors nav-link">About</a>
+          <a href="#" class="text-white/80 hover:text-white transition-colors nav-link">Community</a>
+          <a href="#" class="text-white/80 hover:text-white transition-colors nav-link">Pricing</a>
+          <button class="btn-primary px-5 py-2.5 rounded-full font-semibold text-sm text-white">
+            Get Started
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center justify-center relative overflow-hidden gradient-hero">
+    <div class="absolute inset-0 opacity-5">
+      <div class="absolute top-20 left-20 w-96 h-96 rounded-full border border-white"></div>
+      <div class="absolute bottom-20 right-20 w-64 h-64 rounded-full border border-white"></div>
+    </div>
+
+    <div class="max-w-5xl mx-auto px-6 text-center relative z-10 pt-20">
+      <div class="flex justify-center mb-8">
+        <svg viewBox="-10 -10 120 120" class="w-28 h-28">
+          <path d="M50 8 L20 92 L35 92 L50 55 L65 92 L80 92 Z" fill="white"/>
+          <g class="animate-chevron">
+            <path d="M18 102.5 L50 50 L82 102.5" stroke="#0FB5B5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </g>
+        </svg>
+      </div>
+
+      <h1 class="font-archivo font-black text-4xl md:text-6xl lg:text-7xl text-white mb-6 leading-tight animate-fade-1">
+        Become a Full-Arch<br>Implant Surgeon
+      </h1>
+      
+      <p class="font-outfit text-lg md:text-xl text-white/70 mb-10 max-w-2xl mx-auto animate-fade-2">
+        The definitive education platform that transforms general dentists into confident 
+        full-arch surgeons through guided implant dentistry.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-3">
+        <button class="btn-primary px-8 py-4 rounded-full font-semibold text-white text-lg shadow-xl">
+          Start Your Journey
+        </button>
+        <button class="px-8 py-4 rounded-full font-semibold text-white text-lg border-2 border-white/30 hover:border-white/60 transition-all">
+          Watch Demo
+        </button>
+      </div>
+
+      <div class="mt-20 grid grid-cols-3 gap-8 max-w-3xl mx-auto animate-fade-4">
+        <div class="text-center">
+          <div class="font-archivo font-bold text-3xl md:text-4xl text-white mb-1">130K+</div>
+          <div class="font-outfit text-sm text-white/60">YouTube Subscribers</div>
+        </div>
+        <div class="text-center">
+          <div class="font-archivo font-bold text-3xl md:text-4xl text-white mb-1">46</div>
+          <div class="font-outfit text-sm text-white/60">CE Credits Available</div>
+        </div>
+        <div class="text-center">
+          <div class="font-archivo font-bold text-3xl md:text-4xl text-white mb-1">4K</div>
+          <div class="font-outfit text-sm text-white/60">Surgical Videos</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2">
+      <div class="w-6 h-10 rounded-full border-2 border-white/30 flex justify-center pt-2">
+        <div class="w-1 h-3 bg-white/50 rounded-full animate-bounce"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="font-archivo font-bold text-3xl md:text-4xl mb-4" style="color: var(--navy)">
+          Everything you need to master full-arch
+        </h2>
+        <p class="font-outfit text-gray-600 text-lg max-w-2xl mx-auto">
+          A complete learning system designed to build real confidence, not just knowledge.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="p-8 rounded-3xl bg-gray-50 hover:bg-gray-100 transition-colors group">
+          <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-5 text-white transition-transform group-hover:scale-110" style="background-color: var(--bright-teal)">
+            <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="font-archivo font-bold text-xl mb-3" style="color: var(--navy)">4K Surgical Videos</h3>
+          <p class="font-outfit text-gray-600 leading-relaxed">Multi-angle footage with real-time decision narration. See every detail of complex procedures.</p>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-gray-50 hover:bg-gray-100 transition-colors group">
+          <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-5 text-white transition-transform group-hover:scale-110" style="background-color: var(--bright-teal)">
+            <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <h3 class="font-archivo font-bold text-xl mb-3" style="color: var(--navy)">CE Credit Tracking</h3>
+          <p class="font-outfit text-gray-600 leading-relaxed">Earn continuing education credits as you learn. Automatic tracking and certificate generation.</p>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-gray-50 hover:bg-gray-100 transition-colors group">
+          <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-5 text-white transition-transform group-hover:scale-110" style="background-color: var(--bright-teal)">
+            <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+            </svg>
+          </div>
+          <h3 class="font-archivo font-bold text-xl mb-3" style="color: var(--navy)">Expert Community</h3>
+          <p class="font-outfit text-gray-600 leading-relaxed">Connect with surgeons worldwide. Share cases, ask questions, and learn from peers.</p>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-gray-50 hover:bg-gray-100 transition-colors group">
+          <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-5 text-white transition-transform group-hover:scale-110" style="background-color: var(--bright-teal)">
+            <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+            </svg>
+          </div>
+          <h3 class="font-archivo font-bold text-xl mb-3" style="color: var(--navy)">Complication Mastery</h3>
+          <p class="font-outfit text-gray-600 leading-relaxed">Learn what others won't teach. Real complications and exactly how to recover from them.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curriculum Section -->
+  <section class="py-24" style="background-color: #F7FAFC">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="font-archivo font-bold text-3xl md:text-4xl mb-4" style="color: var(--navy)">
+          A proven path to surgical confidence
+        </h2>
+        <p class="font-outfit text-gray-600 text-lg max-w-2xl mx-auto">
+          Four phases designed around confidence milestones, not modules.
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <div class="bg-white rounded-2xl p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-4 md:gap-8 shadow-sm hover:shadow-md transition-shadow">
+          <div class="font-archivo font-bold text-4xl opacity-20" style="color: var(--bright-teal)">01</div>
+          <div class="flex-1">
+            <h3 class="font-archivo font-bold text-xl mb-2" style="color: var(--navy)">Foundation & Philosophy</h3>
+            <p class="font-outfit text-gray-600">Build the mental models that prevent failure. Case selection, patient communication, and team building.</p>
+          </div>
+          <div class="px-4 py-2 rounded-full font-outfit font-semibold text-sm" style="background-color: rgba(201, 169, 98, 0.15); color: var(--gold)">8 CE</div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-4 md:gap-8 shadow-sm hover:shadow-md transition-shadow">
+          <div class="font-archivo font-bold text-4xl opacity-20" style="color: var(--bright-teal)">02</div>
+          <div class="flex-1">
+            <h3 class="font-archivo font-bold text-xl mb-2" style="color: var(--navy)">Guided Planning Mastery</h3>
+            <p class="font-outfit text-gray-600">Master CBCT interpretation and surgical planning software before touching a patient.</p>
+          </div>
+          <div class="px-4 py-2 rounded-full font-outfit font-semibold text-sm" style="background-color: rgba(201, 169, 98, 0.15); color: var(--gold)">12 CE</div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-4 md:gap-8 shadow-sm hover:shadow-md transition-shadow">
+          <div class="font-archivo font-bold text-4xl opacity-20" style="color: var(--bright-teal)">03</div>
+          <div class="flex-1">
+            <h3 class="font-archivo font-bold text-xl mb-2" style="color: var(--navy)">Surgical Execution</h3>
+            <p class="font-outfit text-gray-600">Step-by-step protocols with multi-angle 4K video and real-time decision narration.</p>
+          </div>
+          <div class="px-4 py-2 rounded-full font-outfit font-semibold text-sm" style="background-color: rgba(201, 169, 98, 0.15); color: var(--gold)">16 CE</div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-4 md:gap-8 shadow-sm hover:shadow-md transition-shadow">
+          <div class="font-archivo font-bold text-4xl opacity-20" style="color: var(--bright-teal)">04</div>
+          <div class="flex-1">
+            <h3 class="font-archivo font-bold text-xl mb-2" style="color: var(--navy)">Complication Mastery</h3>
+            <p class="font-outfit text-gray-600">Real complications and exactly how to recover. The content nobody else provides.</p>
+          </div>
+          <div class="px-4 py-2 rounded-full font-outfit font-semibold text-sm" style="background-color: rgba(201, 169, 98, 0.15); color: var(--gold)">10 CE</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-24 gradient-hero">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="font-archivo font-bold text-3xl md:text-5xl text-white mb-6">
+        Ready to transform your practice?
+      </h2>
+      <p class="font-outfit text-lg text-white/70 mb-10 max-w-2xl mx-auto">
+        Join thousands of dentists who have accelerated their journey to full-arch expertise.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <button class="btn-primary px-8 py-4 rounded-full font-semibold text-white text-lg shadow-xl">
+          Start Free Trial
+        </button>
+        <button class="px-8 py-4 rounded-full font-semibold text-white text-lg border-2 border-white/30 hover:border-white/60 transition-all">
+          Schedule a Demo
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-16 bg-gray-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-12 mb-12">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <svg viewBox="-10 -10 120 120" class="w-12 h-12">
+              <path d="M50 8 L20 92 L35 92 L50 55 L65 92 L80 92 Z" fill="white"/>
+              <path d="M18 102.5 L50 50 L82 102.5" stroke="#0FB5B5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="rotate(180, 50, 50)"/>
+            </svg>
+            <span class="font-archivo font-bold text-xl text-white">All-On-Xperts</span>
+          </div>
+          <p class="font-outfit text-gray-400 text-sm">
+            The definitive education platform for full-arch implant surgery.
+          </p>
+        </div>
+        
+        <div>
+          <h4 class="font-archivo font-bold text-white mb-4">Platform</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="font-outfit text-gray-400 text-sm hover:text-white transition-colors">Courses</a></li>
+            <li><a href="#" class="font-outfit text-gray-400 text-sm hover:text-white transition-colors">Case Library</a></li>
+            <li><a href="#" class="font-outfit text-gray-400 text-sm hover:text-white transition-colors">Live Events</a></li>
+            <li><a href="#" class="font-outfit text-gray-400 text-sm hover:text-white transition-colors">Community</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="font-archivo font-bold text-white mb-4">Company</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="font-outfit text-gray-400 text-sm hover:text-white transition-colors">About</a></li>
+            <li><a href="#" class="font-outfit text-gray-400 text-sm hover:text-white transition-colors">Careers</a></li>
+            <li><a href="#" class="font-outfit text-gray-400 text-sm hover:text-white transition-colors">Press</a></li>
+            <li><a href="#" class="font-outfit text-gray-400 text-sm hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="font-archivo font-bold text-white mb-4">Support</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="font-outfit text-gray-400 text-sm hover:text-white transition-colors">Help Center</a></li>
+            <li><a href="#" class="font-outfit text-gray-400 text-sm hover:text-white transition-colors">Terms of Service</a></li>
+            <li><a href="#" class="font-outfit text-gray-400 text-sm hover:text-white transition-colors">Privacy Policy</a></li>
+            <li><a href="#" class="font-outfit text-gray-400 text-sm hover:text-white transition-colors">CE Credits</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="font-outfit text-gray-500 text-sm">
+          © 2026 All-On-Xperts. All rights reserved.
+        </p>
+        <div class="flex gap-6">
+          <a href="#" class="font-outfit text-gray-500 text-sm hover:text-white transition-colors">YouTube</a>
+          <a href="#" class="font-outfit text-gray-500 text-sm hover:text-white transition-colors">Instagram</a>
+          <a href="#" class="font-outfit text-gray-500 text-sm hover:text-white transition-colors">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', function() {
+      const navbar = document.getElementById('navbar');
+      const navA = document.getElementById('nav-a');
+      const navWordmark = document.getElementById('nav-wordmark');
+      const navLinks = document.querySelectorAll('.nav-link');
+      
+      if (window.scrollY > 50) {
+        navbar.classList.add('nav-scrolled');
+        navA.setAttribute('fill', '#1A365D');
+        navWordmark.classList.remove('text-white');
+        navWordmark.style.color = '#1A365D';
+        navLinks.forEach(link => {
+          link.classList.remove('text-white/80', 'hover:text-white');
+          link.classList.add('text-gray-600', 'hover:text-gray-900');
+        });
+      } else {
+        navbar.classList.remove('nav-scrolled');
+        navA.setAttribute('fill', 'white');
+        navWordmark.style.color = 'white';
+        navLinks.forEach(link => {
+          link.classList.add('text-white/80', 'hover:text-white');
+          link.classList.remove('text-gray-600', 'hover:text-gray-900');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
